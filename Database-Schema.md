@@ -1,0 +1,1 @@
+Schema of the SQlite3 database.
