@@ -1,4 +1,4 @@
-store = {
+`store = {
   session: {},
   songs: {
     allSongs: {
@@ -41,4 +41,4 @@ store = {
       }
     }
   },
-};
+};`
