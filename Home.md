@@ -2,9 +2,9 @@ Welcome to the Cloud-9 Sound wiki!
 
 
 # Useful links
-* API DOCUMENTATION
-*
-*
+1. Demo the live Project!
+* https://git.heroku.com/cloud-9.git
+
 
 # Getting Started
 
