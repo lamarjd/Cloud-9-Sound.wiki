@@ -9,7 +9,7 @@ Welcome to the Cloud-9 Sound wiki!
 # Getting Started
 
 1. Download the repo:
-   * `gh repo clone link` 
+   * `https://github.com/lamarjd/Cloud-9-Sound.git` 
 1. Install dependencies - cd into both frontend and backend directories and run the following command:
    * `npm install`
 1. Run the backend server via `npm start`
