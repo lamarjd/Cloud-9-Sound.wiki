@@ -2,7 +2,7 @@ Welcome to the Cloud-9 Sound wiki!
 
 
 # Useful links
-*
+* `https://github.com/lamarjd/Cloud-9-Sound/wiki/API-Documentation`
 *
 *
 
