@@ -1,4 +1,6 @@
-Welcome to the Cloud-9 Sound wiki!
+Welcome to the Cloud-9 Sound wiki! A SoundCloud Clone.
+
+/home/lamarjd/Desktop/Soundcloud/Cloud-9 Sound/backend/backend-docs/Schema.png
 
 
 # Useful links
