@@ -1,6 +1,7 @@
 Welcome to the Cloud-9 Sound wiki! A SoundCloud Clone.
 
-/home/lamarjd/Desktop/Soundcloud/Cloud-9 Sound/backend/backend-docs/Schema.png
+
+![Schema](https://user-images.githubusercontent.com/98356168/197552980-a7ccd98e-b072-415d-b728-c3c36524361f.png)
 
 
 # Useful links
