@@ -1,12 +1,10 @@
 Welcome to the Cloud-9 Sound wiki! A SoundCloud Clone.
 
-
+# Database Schema Design
 ![Schema](https://user-images.githubusercontent.com/98356168/197552980-a7ccd98e-b072-415d-b728-c3c36524361f.png)
 
 
-# Useful links
-1. Demo the live Project!
-* https://git.heroku.com/cloud-9.git
+# API Documentation
 
 
 # Getting Started
